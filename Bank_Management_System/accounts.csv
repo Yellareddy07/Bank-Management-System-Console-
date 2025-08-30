@@ -1,0 +1,25 @@
+123456,John,2605.0
+T,123456,2025-08-30 13:28:33 Account created with balance: 2950.0
+T,123456,Account created with balance: 5250.0
+T,123456,Account created with balance: 3000.0
+T,123456,Deposited: 3000.0 | New Balance: 6000.0
+T,123456,Withdrew: 750.0 | New Balance: 5250.0
+T,123456,Transferred: 750.0 to Abraham
+T,123456,Withdrew: 2300.0 | New Balance: 2950.0
+T,123456,Transferred: 2300.0 to Abrar
+T,123456,2025-08-30 13:29:22 Withdrew: 345.0 | New Balance: 2605.0
+T,123456,2025-08-30 13:29:22 Transferred: 345.0 to krish
+654321,Abraham,6210.0
+T,654321,2025-08-30 13:28:33 Account created with balance: 6210.0
+T,654321,Account created with balance: 6210.0
+T,654321,Account created with balance: 5700.0
+T,654321,Withdrew: 240.0 | New Balance: 5460.0
+T,654321,Deposited: 750.0 | New Balance: 6210.0
+112233,krish,12690.0
+T,112233,2025-08-30 13:28:56 Account created with balance: 12345.0
+T,112233,2025-08-30 13:29:22 Deposited: 345.0 | New Balance: 12690.0
+456123,Abrar,4690.0
+T,456123,2025-08-30 13:28:33 Account created with balance: 4690.0
+T,456123,Account created with balance: 2390.0
+T,456123,Account created with balance: 2390.0
+T,456123,Deposited: 2300.0 | New Balance: 4690.0
